@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .header {
+      margin-top: 10px;
+      width: 850px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .snap {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .logo {
+      width: 50px;
+    }
+
+    .register {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    strong {
+      padding: 3px;
+      border-radius: 8px;
+      border: 1px solid black;
+      font-size: 12px;
+    }
+
+    h1 {
+      text-align: start;
+    }
+
+    .text {
+      margin-top: 50px;
+      font-size: 25px;
+    }
+
+    .text p {
+      font-size: 15px;
+      color: grey;
+    }
+
+    .img {
+      margin-top: 50px;
+      display: flex;
+      justify-content: start;
+    }
+
+    button {
+      margin-top: 30px;
+      background-color: black;
+      width: 150px;
+      height: 35px;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      margin-bottom: 50px;
+    }
+
+    .hero {
+      width: 300px;
+    }
+
+    .all {
+      display: flex;
+      flex-direction: row;
+      gap: 170px;
+    }
+
+    .photo {
+      width: 70px;
+    }
+
+    .ima {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="snap">
+        <img src="./images/logo.svg" class="logo" />
+        <span>Features <img src="./images/icon-arrow-down.svg"></span>
+        <span>Company <img src="./images/icon-arrow-down.svg"></span>
+        <span>Careers</span>
+        <span>About</span>
+      </div>
+      <div class="register">
+        <span>Login</span>
+        <strong>Register</strong>
+      </div>
+    </div>
+    <div class="all">
+      <div class="text">
+        <h1>Make <br>remote work</h1>
+        <p>Get your team in sync, no matter your location. <br>Streamline processes,
+          create team rituals, and <br> watch productivity soar.</p>
+        <button>Learn more</button>
+        <div class="ima">
+          <img src="./images/client-databiz.svg" class="photo" />
+          <img src="./images/client-audiophile.svg" class="photo" />
+          <img src="./images/client-meet.svg" class="photo" />
+          <img src="./images/client-maker.svg" class="photo" />
+        </div>
+      </div>
+      <div class="img">
+        <img src="./images/image-hero-desktop.png" class="hero" />
+      </div>
+
+    </div>
+
+  </div>
+</body>
+
+</html>
